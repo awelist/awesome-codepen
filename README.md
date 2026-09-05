@@ -1,4 +1,4 @@
-# Awesome CodePen [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome CodePen [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![GitHub Sponsors](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awesomelistsio) &nbsp; 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) &nbsp; 
@@ -86,10 +86,10 @@ CodePen is a popular online code editor and social development platform for fron
 
 ## Related Awesome Lists
 
-- **[Awesome CSS](https://github.com/awesomelistsio/awesome-css)**
-- **[Awesome Front-End Development](https://github.com/awesomelistsio/awesome-front-end-development)**
-- **[Awesome HTML5](https://github.com/awesomelistsio/awesome-html5)**
-- **[Awesome JavaScript](https://github.com/awesomelistsio/awesome-javascript)**
+- **[Awesome CSS](https://github.com/brandonhimpfen/awesome-css)**
+- **[Awesome Front-End Development](https://github.com/brandonhimpfen/awesome-front-end-development)**
+- **[Awesome HTML5](https://github.com/brandonhimpfen/awesome-html5)**
+- **[Awesome JavaScript](https://github.com/brandonhimpfen/awesome-javascript)**
   
 ## Contribute
 
